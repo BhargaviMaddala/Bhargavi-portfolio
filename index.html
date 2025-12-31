@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bhargavi | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">Bhargavi Maddala | ECE Graduate </h2>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button id="darkModeBtn">🌙</button></li>
+            
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="home">
+    <h1>Hi, I'm <span>Bhargavi</span></h1>
+    <p class="typing"></p>
+
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/bhargavimaddala" target="_blank" class="social-btn linkedin">
+            <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="https://github.com/BhargaviMaddala" target="_blank" class="social-btn github">
+            <i class="fab fa-github"></i> GitHub
+        </a>
+    </div>
+
+    <a href="resume.pdf" download class="resume-btn">
+        <i class="fas fa-download"></i> Download Resume
+    </a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section reveal">
+    <h2>About Me</h2>
+    <p>
+        I am an Electronics and Communication Engineering undergraduate with experience in
+        both <strong>hardware and software development</strong>. I have worked on embedded
+        systems, IoT-based projects, and full-stack web applications.
+        <br><br>
+        I enjoy building real-world solutions by integrating hardware with software and
+        continuously improving my technical skills.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section reveal">
+    <h2>Technical Skills</h2>
+
+    <div class="skill"><span>HTML & CSS</span><div class="progress"><div style="width:90%"></div></div></div>
+    <div class="skill"><span>JavaScript</span><div class="progress"><div style="width:75%"></div></div></div>
+    <div class="skill"><span>Java</span><div class="progress"><div style="width:80%"></div></div></div>
+    <div class="skill"><span>C / Embedded C</span><div class="progress"><div style="width:85%"></div></div></div>
+    <div class="skill"><span>Python & OpenCV</span><div class="progress"><div style="width:70%"></div></div></div>
+    <div class="skill"><span>MATLAB</span><div class="progress"><div style="width:65%"></div></div></div>
+    <div class="skill"><span>AutoCAD</span><div class="progress"><div style="width:60%"></div></div></div>
+    <div class="skill"><span>ESP32 / IoT</span><div class="progress"><div style="width:80%"></div></div></div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section reveal">
+    <h2>Projects</h2>
+
+    <div class="project-container">
+        <div class="project-card">
+            <h3>Home Security System using ESP32-CAM</h3>
+            <p>IoT-based system sending real-time image alerts via Telegram.</p>
+            <p class="tech"><strong>Technologies:</strong> ESP32-CAM, Embedded C, IoT, Telegram API</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Blood Group Detection using Fingerprint</h3>
+            <p>Non-invasive blood group identification using ML & image processing.</p>
+            <p class="tech"><strong>Technologies:</strong> Python, OpenCV, Machine Learning</p>
+        </div>
+
+        <div class="project-card">
+            <h3>College Event Planning Web App</h3>
+            <p>Full-stack application for college event management.</p>
+            <p class="tech"><strong>Technologies:</strong> Java, Spring Boot, React, MySQL</p>
+        </div>
+    </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section reveal">
+    <h2>Certifications</h2>
+
+    <div class="certification-container">
+        <div class="cert-card"><i class="fas fa-certificate"></i><p>ServiceNow Certified System Administrator (CSA)</p></div>
+        <div class="cert-card"><i class="fas fa-certificate"></i><p>Micro-Certification – Welcome to ServiceNow</p></div>
+        <div class="cert-card"><i class="fas fa-certificate"></i><p>NPTEL – CMOS Digital VLSI Design</p></div>
+        <div class="cert-card"><i class="fas fa-certificate"></i><p>AWS Cloud Foundations</p></div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section reveal">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 Bhargavi | Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
